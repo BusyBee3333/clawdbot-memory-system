@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "defaults": {
+      "memorySearch": {
+        "provider": "gemini",
+        "model": "gemini-embedding-001"
+      }
+    }
+  }
+}
